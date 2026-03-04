@@ -133,18 +133,18 @@ a{ color: inherit; }
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 26px;
+  gap: 100px;
   padding: 14px 0;
   flex-wrap: wrap;
 }
 
 .sponsor-logo{
-  height: 40px;
+  height: 45px;
   width: auto;
   opacity: .92;
   filter: drop-shadow(0 10px 22px rgba(0,0,0,.22));
 }
-.sponsor-logo--wide{ height: 44px; }
+.sponsor-logo--wide{ height: 52px; }
 
 @media (max-width: 720px){
   .brand-subtitle{ display: none; }
